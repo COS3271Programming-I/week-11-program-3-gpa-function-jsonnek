@@ -1,0 +1,19 @@
+/Users/jonathansonnek/Library/Java/JavaVirtualMachines/openjdk-25.0.2/Contents/Home/bin/java -javaagent:/Applications/IntelliJ IDEA.app/Contents/lib/idea_rt.jar=54287 -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath /Users/jonathansonnek/Documents/GitHub/week-11-program-3-gpa-function-jsonnek/out/production/GPA Function Main
+How many courses?
+3
+Course 1 letter grade (e.g. A, B+, C-):
+A
+Course 1 credits:
+3
+Course 2 letter grade (e.g. A, B+, C-):
+B
+Course 2 credits:
+4
+Course 3 letter grade (e.g. A, B+, C-):
+A
+Course 3 credits:
+2
+GPA: 3.56
+
+Process finished with exit code 0
+
